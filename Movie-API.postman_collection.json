@@ -1,0 +1,121 @@
+{
+  "info": {
+    "_postman_id": "5fcd53db-5548-4d68-8c1d-9485754ca039",
+    "name": "Movie-API",
+    "description": "Full test suite for Spring Boot Movie-API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01-Genres",
+      "item": [
+        { "name": "Create Action", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Action\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } },
+        { "name": "Create Sci-Fi", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Sci-Fi\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } },
+        { "name": "Create Drama", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Drama\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } },
+        { "name": "Create Comedy", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Comedy\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } },
+        { "name": "Create Thriller", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Thriller\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } }
+      ]
+    },
+    {
+      "name": "02-Actors",
+      "item": [
+        { "name": "Tom Hanks", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Tom Hanks\", \"birthDate\": \"1956-07-09\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Leonardo DiCaprio", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Leonardo DiCaprio\", \"birthDate\": \"1974-11-11\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Brad Pitt", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Brad Pitt\", \"birthDate\": \"1963-12-18\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Meryl Streep", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Meryl Streep\", \"birthDate\": \"1949-06-22\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Will Smith", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Will Smith\", \"birthDate\": \"1968-09-25\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Keanu Reeves", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Keanu Reeves\", \"birthDate\": \"1964-09-02\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Tom Cruise", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Tom Cruise\", \"birthDate\": \"1962-07-03\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Ellen Page", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Ellen Page\", \"birthDate\": \"1987-02-21\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Tom Hardy", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Tom Hardy\", \"birthDate\": \"1977-09-15\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Morgan Freeman", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Morgan Freeman\", \"birthDate\": \"1937-06-01\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Robert Downey Jr.", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Robert Downey Jr.\", \"birthDate\": \"1965-04-04\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Scarlett Johansson", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Scarlett Johansson\", \"birthDate\": \"1984-11-22\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Chris Hemsworth", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Chris Hemsworth\", \"birthDate\": \"1983-08-11\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Denzel Washington", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Denzel Washington\", \"birthDate\": \"1954-12-28\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "Julia Roberts", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Julia Roberts\", \"birthDate\": \"1967-10-28\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } }
+      ]
+    },
+    {
+      "name": "03-Movies",
+      "item": [
+        { "name": "Inception", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Inception\", \"releaseYear\": 2010, \"duration\": 148, \"genreIds\": [1, 2, 5], \"actorIds\": [2, 8, 9]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Matrix", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Matrix\", \"releaseYear\": 1999, \"duration\": 136, \"genreIds\": [1, 2], \"actorIds\": [6, 2]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Forrest Gump", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Forrest Gump\", \"releaseYear\": 1994, \"duration\": 142, \"genreIds\": [3], \"actorIds\": [1]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Fight Club", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Fight Club\", \"releaseYear\": 1999, \"duration\": 139, \"genreIds\": [1, 3], \"actorIds\": [3, 11]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Dark Knight", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Dark Knight\", \"releaseYear\": 2008, \"duration\": 152, \"genreIds\": [1, 5], \"actorIds\": [11, 10]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Interstellar", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Interstellar\", \"releaseYear\": 2014, \"duration\": 169, \"genreIds\": [2, 3], \"actorIds\": [2, 10]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Mission Impossible", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Mission Impossible\", \"releaseYear\": 1996, \"duration\": 110, \"genreIds\": [1], \"actorIds\": [7]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Devil Wears Prada", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Devil Wears Prada\", \"releaseYear\": 2006, \"duration\": 109, \"genreIds\": [3, 4], \"actorIds\": [4, 15]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Iron Man", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Iron Man\", \"releaseYear\": 2008, \"duration\": 126, \"genreIds\": [1, 2], \"actorIds\": [11, 12]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Pursuit of Happyness", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Pursuit of Happyness\", \"releaseYear\": 2006, \"duration\": 117, \"genreIds\": [3], \"actorIds\": [5]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "John Wick", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"John Wick\", \"releaseYear\": 2014, \"duration\": 101, \"genreIds\": [1], \"actorIds\": [6]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Mamma Mia!", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Mamma Mia!\", \"releaseYear\": 2008, \"duration\": 108, \"genreIds\": [4, 3], \"actorIds\": [4]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Avengers: Endgame", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Avengers: Endgame\", \"releaseYear\": 2019, \"duration\": 181, \"genreIds\": [1, 2], \"actorIds\": [11, 12, 13]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Training Day", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Training Day\", \"releaseYear\": 2001, \"duration\": 122, \"genreIds\": [1, 3], \"actorIds\": [14]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Shawshank Redemption", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Shawshank Redemption\", \"releaseYear\": 1994, \"duration\": 142, \"genreIds\": [3], \"actorIds\": [1, 10]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Die Hard", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Die Hard\", \"releaseYear\": 1988, \"duration\": 132, \"genreIds\": [1], \"actorIds\": [7]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Pretty Woman", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Pretty Woman\", \"releaseYear\": 1990, \"duration\": 119, \"genreIds\": [3, 4], \"actorIds\": [15]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Thor", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Thor\", \"releaseYear\": 2011, \"duration\": 115, \"genreIds\": [1, 2], \"actorIds\": [13]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "The Silence of the Lambs", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"The Silence of the Lambs\", \"releaseYear\": 1991, \"duration\": 118, \"genreIds\": [5, 3], \"actorIds\": [4]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "Gladiator", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"title\": \"Gladiator\", \"releaseYear\": 2000, \"duration\": 155, \"genreIds\": [1, 3], \"actorIds\": [3]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } }
+      ]
+    },
+    {
+      "name": "04-CRUD",
+      "item": [
+        { "name": "GET all genres", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/genres", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"] } } },
+        { "name": "GET all actors", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "GET genre by id", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/genres/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres", "1"] } } },
+        { "name": "PATCH genre name", "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Action & Adventure\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/genres/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres", "1"] } } },
+        { "name": "DELETE genre (no force)", "request": { "method": "DELETE", "url": { "raw": "{{baseUrl}}/movie-api/genres/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres", "1"] } } },
+        { "name": "DELETE genre (force)", "request": { "method": "DELETE", "url": { "raw": "{{baseUrl}}/movie-api/genres/1?force=true", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres", "1"], "query": [{ "key": "force", "value": "true" }] } } },
+        { "name": "GET all movies", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"] } } },
+        { "name": "GET movie by id", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "1"] } } },
+        { "name": "PATCH actors in movie", "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"actorIds\": [1, 3]}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "1"] } } }
+      ]
+    },
+    {
+      "name": "05-Filters",
+      "item": [
+        { "name": "Movies by genre", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?genre=1", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "genre", "value": "1" }] } } },
+        { "name": "Movies by genreName", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?genreName=Action", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "genreName", "value": "Action" }] } } },
+        { "name": "Movies by year", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?year=1999", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "year", "value": "1999" }] } } },
+        { "name": "Movies by actor", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?actor=1", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "actor", "value": "1" }] } } },
+        { "name": "Actors in movie", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies/1/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "1", "actors"] } } }
+      ]
+    },
+    {
+      "name": "06-Pagination",
+      "item": [
+        { "name": "Movies page 0 size 5", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?page=0&size=5", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "page", "value": "0" }, { "key": "size", "value": "5" }] } } },
+        { "name": "genres page 0 size 3", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/genres?page=0&size=3", "host": ["{{baseUrl}}"], "path": ["movie-api", "genres"], "query": [{ "key": "page", "value": "0" }, { "key": "size", "value": "3" }] } } },
+        { "name": "Invalid page", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies?page=-1&size=999", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies"], "query": [{ "key": "page", "value": "-1" }, { "key": "size", "value": "999" }] } } }
+      ]
+    },
+    {
+      "name": "07-Search",
+      "item": [
+        { "name": "Search movies by partial title", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies/search?title=matrix", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "search"], "query": [{ "key": "title", "value": "matrix" }] } } },
+        { "name": "Search movies by partial title case-insensitive", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies/search?title=CLUB", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "search"], "query": [{ "key": "title", "value": "STAR" }] } } },
+        { "name": "Search actors by name", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/actors?name=tom", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"], "query": [{ "key": "name", "value": "tom" }] } } }
+      ]
+    },
+    {
+      "name": "08-Errors",
+      "item": [
+        { "name": "GET non-existent movie", "request": { "method": "GET", "url": { "raw": "{{baseUrl}}/movie-api/movies/999", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "999"] } } },
+        { "name": "POST actor invalid date", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"name\": \"Invalid\", \"birthDate\": \"1990-13-32\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/actors", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors"] } } },
+        { "name": "PATCH id", "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"id\": 999, \"title\": \"Hacked\"}" }, "url": { "raw": "{{baseUrl}}/movie-api/movies/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "movies", "1"] } } },
+        { "name": "DELETE actor without force", "request": { "method": "DELETE", "url": { "raw": "{{baseUrl}}/movie-api/actors/1", "host": ["{{baseUrl}}"], "path": ["movie-api", "actors", "1"] } } }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
